@@ -21,6 +21,7 @@
     "walkthrough": "tsx src/cli/walkthrough.ts",
     "dashboard": "tsx src/dashboard/main.ts",
     "attack:all": "tsx src/cli/attack-all.ts",
+    "bench:migration": "node --expose-gc --import tsx src/cli/bench-migration.ts",
     "docs:traceability": "tsx scripts/build-traceability.ts"
   },
   "dependencies": {

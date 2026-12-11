@@ -19,3 +19,9 @@ pnpm demo:migrate --mode direct      # direct: over HTTP on 127.0.0.1
 pnpm demo:e2e                 # indirect mode (via files)
 pnpm demo:e2e --mode direct   # direct mode (HTTP on loopback)
 
+pnpm demo:migrate --profile hardened
+
+The default mode is indirect, which passes the request and response through files in out/indirect/. Add --mode to choose
+
+pnpm demo:migrate --profile hardened --mode indirect
+pnpm demo:migrate --profile hardened --mode direct    # export service over TLS 1.3 on loopback
